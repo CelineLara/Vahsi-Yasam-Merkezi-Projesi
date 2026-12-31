@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Yaban hayvanlarının beslenme, tedavi ve rehabilitasyon süreçlerine katkıda bulunabileceğiniz CHYM destek paketleri.">
+    <title>Destek Paketleri | CHYM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-kutu">
+            <h1>CimCime Hayvan Yaşam Merkezi</h1>
+            <span class="kisaltma">CHYM • Yaban Hayatı Koruma</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hayvanlar.html">Hayvanlarımız</a>
+            <a href="destek.html" class="aktif">Destek Paketleri</a>
+            <a href="iletisim.html">İletişim</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="sayfa-baslik">
+            <h2>Destek Paketleri</h2>
+            <p>Merkezimizdeki yaban hayvanlarının tedavisi, beslenmesi ve bakımı için dilediğiniz paketleri seçebilirsiniz.</p>
+        </section>
+
+        <!-- 12 Paketlik 4'lü Izgara -->
+        <section class="paket-galeri">
+
+            <!-- 1 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">BESLENME</span>
+                    <h3>Minik Pati Maması</h3>
+                    <p class="fiyat">100 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>3 günlük taze sebze ve meyve</li>
+                        <li>Vitamin takviyesi</li>
+                        <li>Dijital teşekkür kartı</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Minik Pati Maması', 100)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 2 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">KUŞLAR</span>
+                    <h3>Kuş Yemi Paketi</h3>
+                    <p class="fiyat">100 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>1 haftalık özel tohum karışımı</li>
+                        <li>Kalsiyum ve mineral bloğu</li>
+                        <li>Taze su ve banyo alanı bakımı</li>
+                        <li>Dijital teşekkür kartı</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Kuş Yemi Paketi', 100)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 3 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">BAŞLANGIÇ</span>
+                    <h3>Haftalık Beslenme</h3>
+                    <p class="fiyat">150 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>1 haftalık tam öğün desteği</li>
+                        <li>Özel diyet programı</li>
+                        <li>Aylık merkez bülteni</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Haftalık Beslenme', 150)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 4 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">SÜRÜNGENLER</span>
+                    <h3>Isı & Teraryum</h3>
+                    <p class="fiyat">150 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>UVB ısıtma lambası bakımı</li>
+                        <li>Nem kontrol sistemi</li>
+                        <li>Doğal ağaç kabuğu tabanı</li>
+                        <li>Dijital teşekkür belgesi</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Isı & Teraryum', 150)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 5 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">SAĞLIK</span>
+                    <h3>İlk Yardım Çantası</h3>
+                    <p class="fiyat">250 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>Yara bakım ve pansuman</li>
+                        <li>Parazit tedavisi</li>
+                        <li>İlk muayene tahlilleri</li>
+                        <li>Tedavi sonrası fotoğraf</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('İlk Yardım Çantası', 250)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 6 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">OYUN & EĞİTİM</span>
+                    <h3>Zenginleştirme</h3>
+                    <p class="fiyat">250 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>Doğal halat ve tırmanma parkuru</li>
+                        <li>Zekâ geliştirici mama bulmacaları</li>
+                        <li>Stres azaltıcı oyuncaklar</li>
+                        <li>Oyun anından kısa video</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Zenginleştirme', 250)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 7 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">TEDAVİ</span>
+                    <h3>Veteriner Kontrolü</h3>
+                    <p class="fiyat">350 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>Kapsamlı sağlık taraması</li>
+                        <li>Gerekli ilaç ve aşılar</li>
+                        <li>Röntgen veya kan tahlili</li>
+                        <li>Seçtiğin hayvandan fotoğraf</li>
+                        <li>Dijital teşekkür belgesi</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Veteriner Kontrolü', 350)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 8 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">KURTARMA</span>
+                    <h3>Acil Kurtarma Aracı</h3>
+                    <p class="fiyat">350 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>İhbar noktasına ulaşım yakıtı</li>
+                        <li>Güvenli taşıma kafesi</li>
+                        <li>Acil müdahale ekibi desteği</li>
+                        <li>Kurtarma hikâyesi bülteni</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Acil Kurtarma Aracı', 350)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 9 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">BARINMA</span>
+                    <h3>Sıcak Yuva Bakımı</h3>
+                    <p class="fiyat">500 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>Barınak temizliği ve hijyen</li>
+                        <li>Kışlık yalıtım ve saman</li>
+                        <li>15 günlük tüm beslenme</li>
+                        <li>İsmine özel destek sertifikası</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Sıcak Yuva Bakımı', 500)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 10 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">DOĞAYA DÖNÜŞ</span>
+                    <h3>Rehabilitasyon</h3>
+                    <p class="fiyat">500 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>Doğal avlanma eğitim alanı</li>
+                        <li>Uçuş / koşu egzersiz takibi</li>
+                        <li>Takip çipi ve sağlık onayı</li>
+                        <li>Doğaya salım videosu</li>
+                        <li>Koruyucu sertifikası</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Rehabilitasyon', 500)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 11 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">KORUYUCU</span>
+                    <h3>Aylık Tam Destek</h3>
+                    <p class="fiyat">750 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>1 aylık tüm bakım ve mama</li>
+                        <li>Düzenli veteriner gözetimi</li>
+                        <li>Haftalık gelişim fotoğrafı</li>
+                        <li>Merkez ziyaret önceliği</li>
+                        <li>İsmine özel koruyucu belgesi</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Aylık Tam Destek', 750)">Bu Paketi Seç</button>
+            </div>
+
+            <!-- 12 -->
+            <div class="paket-kart">
+                <div>
+                    <span class="etiket">ÖMÜR BOYU</span>
+                    <h3>Gönüllü Sponsor</h3>
+                    <p class="fiyat">1000 TL</p>
+                    <ul class="paket-ozellikler">
+                        <li>Kalıcı bir sakinin tüm masrafları</li>
+                        <li>Barınak tabelasında ismin yer alır</li>
+                        <li>Özel video ve fotoğraf albümü</li>
+                        <li>Yıllık merkez raporu</li>
+                        <li>Özel tasarım teşekkür sertifikası</li>
+                    </ul>
+                </div>
+                <button class="pembe-buton" onclick="paketSec('Gönüllü Sponsor', 1000)">Bu Paketi Seç</button>
+            </div>
+
+        </section>
+
+        <!-- Seçim Özeti ve Butonlar -->
+        <section class="secim-kutusu">
+            <p id="secimMesaji">Henüz bir destek paketi seçmediniz.</p>
+            <p><strong>Toplam Destek Tutarı: <span id="toplamTutar">0</span> TL</strong></p>
+            <div class="buton-satir">
+                <button class="sifirla-buton" onclick="sepetiSifirla()">Seçimi Temizle</button>
+                <a href="tesekkur.html" target="_blank" class="odeme-buton">Ödemeye Geç</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 CimCime Hayvan Yaşam Merkezi (CHYM)</p>
+    </footer>
+
+    <script src="destek.js"></script>
+</body>
+</html>

@@ -1,0 +1,721 @@
+/* 1. RENK PALETİMİZ */
+:root {
+    --pembe: #f8efe9;
+    --vurgu-pembe: #fad7d0;
+    --acik-yesil: #e3ecd8;
+    --koyu-yesil: #203d29;
+    --koyu-kahve: #46302d;
+}
+
+/* Genel Sayfa Ayarları */
+body {
+    background-color: #ede6dc;
+    color: var(--koyu-kahve);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+/* Üst Menü */
+header {
+    background-color: var(--koyu-yesil);
+    padding: 35px 20px 30px 20px;
+    text-align: center;
+    border-bottom: 6px solid #5b7553;
+}
+
+.logo-kutu {
+    display: inline-block;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    margin-bottom: 24px;
+}
+
+.logo-kutu h1 {
+    margin: 0;
+    font-size: 36px;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.kisaltma {
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: #d6e2c3;
+    display: block;
+    margin-top: 6px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Menü Linkleri */
+nav a {
+    text-decoration: none;
+    color: #f8efe9;
+    font-weight: 600;
+    margin: 0 10px;
+    padding: 9px 20px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.aktif {
+    background-color: #ffffff;
+    color: var(--koyu-yesil);
+}
+
+/* Ana İçerik */
+main {
+    max-width: 1120px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+/* Karşılama Kartı (Ana Sayfa) */
+.hero-kart {
+    background-color: var(--acik-yesil);
+    border: 2px solid var(--koyu-yesil);
+    padding: 55px 40px;
+    border-radius: 24px;
+    box-shadow: 0 10px 28px rgba(32, 61, 41, 0.1);
+    text-align: center;
+}
+
+.etiket {
+    background-color: var(--vurgu-pembe);
+    color: var(--koyu-kahve);
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    border: 1px solid rgba(70, 48, 45, 0.15);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.hero-kart h2 {
+    font-size: 38px;
+    color: var(--koyu-kahve);
+    margin: 22px 0 14px 0;
+}
+
+/* Ana Buton */
+.pembe-buton {
+    display: inline-block;
+    margin-top: 24px;
+    background-color: var(--koyu-yesil);
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 14px 32px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.pembe-buton:hover {
+    background-color: var(--koyu-kahve);
+    transform: translateY(-2px);
+}
+
+/* --- SAYFA BAŞLIKLARI --- */
+.sayfa-baslik {
+    text-align: center;
+    background-color: var(--acik-yesil);
+    border: 2px solid var(--koyu-yesil);
+    border-radius: 18px;
+    padding: 25px 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 6px 18px rgba(32, 61, 41, 0.1);
+}
+
+.sayfa-baslik h2 {
+    font-size: 36px;
+    margin: 0 0 10px 0;
+}
+
+.kategori-baslik {
+    background-color: var(--koyu-yesil);
+    color: var(--pembe);
+    padding: 14px 25px;
+    border-radius: 16px;
+    margin: 55px 0 30px 0;
+    font-size: 30px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+/* --- HAYVANLAR SAYFASI & DÖNEN KARTLAR --- */
+.kart-galeri {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.kart {
+    flex: 1 1 300px;
+    height: 410px;
+    perspective: 1000px;
+}
+
+.kart-ic {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.7s;
+    transform-style: preserve-3d;
+}
+
+.kart:hover .kart-ic {
+    transform: rotateY(180deg);
+}
+
+.kart-on, .kart-arka {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 20px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 20px rgba(70, 48, 45, 0.12);
+    overflow: hidden;
+}
+
+.kart-on {
+    background-color: var(--acik-yesil);
+    border: 3px solid var(--koyu-yesil);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.kart-foto {
+    height: 76%;
+    background-color: var(--koyu-yesil);
+    overflow: hidden;
+}
+
+.kart-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.kart-alt-bilgi {
+    height: 24%;
+    background-color: var(--acik-yesil);
+    border-top: 3px solid var(--koyu-yesil);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 6px 10px;
+    text-align: center;
+}
+
+.kart-alt-bilgi h3 {
+    margin: 0;
+    font-size: 20px;
+    color: var(--koyu-kahve);
+}
+
+.kart-alt-bilgi .bilimsel {
+    font-style: italic;
+    font-size: 14px;
+    color: var(--koyu-yesil);
+    margin-top: 3px;
+}
+
+.kart-arka {
+    background-color: var(--koyu-kahve);
+    color: var(--pembe);
+    border: 3px solid var(--acik-yesil);
+    transform: rotateY(180deg);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+    font-size: 14px;
+}
+
+.kart-arka h3 {
+    margin: 0 0 12px 0;
+    color: var(--acik-yesil);
+    border-bottom: 1px solid var(--acik-yesil);
+    padding-bottom: 6px;
+    font-size: 20px;
+}
+
+.kart-arka p { margin: 6px 0; }
+.kart-arka strong { color: var(--acik-yesil); }
+
+/* --- DESTEK PAKETLERİ (4'ER 4'ER + FİYATA GÖRE KOYULAŞAN RENK GEÇİŞİ) --- */
+.paket-galeri {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.paket-kart {
+    border-radius: 22px;
+    padding: 24px 16px;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(70, 48, 45, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s;
+}
+
+.paket-kart:hover {
+    transform: translateY(-4px);
+}
+
+/* 1-2. Paket (100 TL - En Açık Yeşil) */
+.paket-kart:nth-child(1), .paket-kart:nth-child(2) {
+    background-color: #d6e2c3;
+    color: var(--koyu-kahve);
+}
+
+/* 3-4. Paket (150 TL - Açık Adaçayı Yeşili) */
+.paket-kart:nth-child(3), .paket-kart:nth-child(4) {
+    background-color: #bfd1a2;
+    color: var(--koyu-kahve);
+}
+
+/* 5-6. Paket (250 TL - Orta Yeşil) */
+.paket-kart:nth-child(5), .paket-kart:nth-child(6) {
+    background-color: #a3b883;
+    color: var(--koyu-kahve);
+}
+
+/* 7-8. Paket (350 TL - Koyu Yosun Yeşili) */
+.paket-kart:nth-child(7), .paket-kart:nth-child(8) {
+    background-color: #7c9160;
+    color: var(--pembe);
+}
+
+/* 9-10. Paket (500 TL - Orman Yeşili) */
+.paket-kart:nth-child(9), .paket-kart:nth-child(10) {
+    background-color: #5b6944;
+    color: var(--pembe);
+}
+
+/* 11. Paket (750 TL - En Koyu Yeşil) */
+.paket-kart:nth-child(11) {
+    background-color: #485236;
+    color: var(--pembe);
+}
+
+/* 12. Paket (1000 TL - Koyu Kahve / VIP) */
+.paket-kart:nth-child(12) {
+    background-color: #46302d;
+    color: var(--pembe);
+}
+
+/* Koyu renkli kartların (7-12) içindeki buton ve etiketler */
+.paket-kart:nth-child(n+7) .etiket,
+.paket-kart:nth-child(n+7) .pembe-buton {
+    background-color: var(--pembe);
+    color: var(--koyu-kahve);
+}
+
+.paket-kart:nth-child(n+7) .pembe-buton:hover {
+    background-color: var(--acik-yesil);
+}
+
+.fiyat {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.paket-ozellikler {
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.paket-ozellikler li {
+    padding: 6px 0;
+    border-bottom: 1px solid currentColor;
+    opacity: 0.9;
+}
+
+/* Seçim Özeti Kutusu */
+.secim-kutusu {
+    background-color: var(--acik-yesil);
+    border: 2px solid var(--koyu-yesil);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+.buton-satir {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.sifirla-buton {
+    background-color: transparent;
+    color: var(--koyu-kahve);
+    border: 2px solid var(--koyu-kahve);
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.odeme-buton {
+    background-color: var(--koyu-yesil);
+    color: var(--pembe);
+    border: 2px solid var(--koyu-yesil);
+    padding: 10px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.odeme-buton:hover {
+    background-color: var(--koyu-kahve);
+    border-color: var(--koyu-kahve);
+}
+
+/* --- İLETİŞİM SAYFASI (SOL BİLGİ / SAĞ FORM) --- */
+.iletisim-kapsayici {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.bilgi-kutu, .form-kutu {
+    background-color: var(--acik-yesil);
+    border: 2px solid var(--koyu-yesil);
+    border-radius: 24px;
+    padding: 35px;
+}
+
+.bilgi-kutu h3, .form-kutu h3 {
+    margin-top: 0;
+    font-size: 24px;
+    color: var(--koyu-kahve);
+    border-bottom: 2px solid var(--koyu-yesil);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.bilgi-satir { margin-bottom: 25px; }
+.bilgi-satir p { margin: 10px 0 0 0; font-size: 16px; font-weight: 500; }
+
+#iletisimForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#iletisimForm label { font-weight: bold; font-size: 14px; margin-top: 5px; }
+
+#iletisimForm input, #iletisimForm select, #iletisimForm textarea {
+    padding: 12px;
+    border: 2px solid var(--koyu-yesil);
+    border-radius: 12px;
+    background-color: var(--pembe);
+    color: var(--koyu-kahve);
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.sonuc-yazi {
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Alt Bilgi */
+/* --- ANA SAYFA EK BÖLÜMLER (AMAÇ & DESTEK ETKİSİ) --- */
+.bilgi-bolumu {
+    margin-top: 55px;
+}
+
+.amac-kart {
+    background-color: var(--acik-yesil);
+    border: 2px solid var(--koyu-yesil);
+    border-radius: 22px;
+    padding: 40px 35px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(32, 61, 41, 0.08);
+}
+
+.amac-kart h2 {
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.amac-kart p {
+    max-width: 820px;
+    margin: 0 auto;
+    font-size: 16px;
+}
+
+.bolum-baslik {
+    text-align: center;
+    font-size: 32px;
+    color: var(--koyu-kahve);
+    margin-bottom: 30px;
+}
+
+.etki-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.etki-kart {
+    background-color: var(--acik-yesil);
+    border: 2px solid var(--koyu-yesil);
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(32, 61, 41, 0.08);
+    transition: transform 0.3s;
+}
+
+.etki-kart:hover {
+    transform: translateY(-4px);
+}
+
+.etki-kart h3 {
+    margin-top: 0;
+    font-size: 18px;
+    color: var(--koyu-yesil);
+}
+
+.etki-kart p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* --- SİTE HARİTALI ALT BİLGİ (FOOTER) --- */
+footer {
+    background-color: var(--koyu-kahve);
+    color: var(--pembe);
+    margin-top: 75px;
+    padding: 50px 20px 20px 20px;
+    font-size: 14px;
+}
+
+.site-haritasi {
+    max-width: 1120px;
+    margin: 0 auto 35px auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    text-align: left;
+}
+
+.harita-sutun h4 {
+    color: var(--acik-yesil);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 17px;
+    margin: 0 0 14px 0;
+    border-bottom: 1px solid rgba(227, 236, 216, 0.3);
+    padding-bottom: 8px;
+}
+
+.harita-sutun ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.harita-sutun ul li {
+    margin-bottom: 8px;
+}
+
+.harita-sutun a {
+    color: var(--pembe);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.harita-sutun a:hover {
+    color: var(--acik-yesil);
+    text-decoration: underline;
+}
+
+.alt-telif {
+    text-align: center;
+    border-top: 1px solid rgba(248, 239, 233, 0.2);
+    padding-top: 18px;
+    font-size: 13px;
+    opacity: 0.85;
+}
+/* --- OTOMATİK FOTOĞRAF SLAYTI --- */
+.slider-kapsayici {
+    position: relative;
+    width: 100%;
+    height: 430px;                 /* Slayt yüksekliği (istersen 350px-500px arası değiştirebilirsin) */
+    overflow: hidden;
+    background-color: var(--koyu-yesil);
+    border-bottom: 5px solid var(--koyu-yesil);
+}
+
+.slayt {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;             /* Fotoğrafı sündürmeden tam ekrana oturtur */
+    opacity: 0;
+    transition: opacity 1s ease-in-out; /* Yumuşak geçiş efekti */
+}
+
+.slayt.aktif-slayt {
+    opacity: 1;
+}
+
+/* --- ZİYARET SAATLERİ TABLOSU --- */
+.saatler-kutu {
+    background-color: var(--acik-yesil);
+    border: 2px solid var(--koyu-yesil);
+    border-radius: 22px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(32, 61, 41, 0.08);
+}
+
+.saatler-kutu h2 {
+    font-size: 30px;
+    margin: 15px 0 8px 0;
+}
+
+.saat-tablosu {
+    width: 100%;
+    max-width: 750px;
+    margin: 25px auto 0 auto;
+    border-collapse: collapse;
+    background-color: #f8efe9;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(70, 48, 45, 0.08);
+}
+
+.saat-tablosu th {
+    background-color: var(--koyu-yesil);
+    color: #ffffff;
+    padding: 14px;
+    font-size: 16px;
+}
+
+.saat-tablosu td {
+    padding: 12px 15px;
+    border-bottom: 1px solid rgba(32, 61, 41, 0.15);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.saat-tablosu tr:last-child td {
+    border-bottom: none;
+}
+
+/* Pazartesi (Kapalı) satırını tatlı pembe ile vurgular */
+.kapali-satir {
+    background-color: var(--vurgu-pembe);
+    color: var(--koyu-kahve);
+    font-weight: bold;
+}
+/* --- RESPONSIVE TASARIM (TABLET VE MOBİL UYUMU) --- */
+
+/* Tablet Ekranlar (900px ve altı) */
+@media (max-width: 900px) {
+    .paket-galeri,
+    .etki-grid,
+    .site-haritasi {
+        grid-template-columns: repeat(2, 1fr); /* 4 sütundan 2 sütuna düşer */
+    }
+
+    .iletisim-kapsayici {
+        grid-template-columns: 1fr;            /* İletişim bilgileri ve form alt alta geçer */
+    }
+
+    .slider-kapsayici {
+        height: 340px;
+    }
+}
+
+/* Mobil Ekranlar (600px ve altı) */
+@media (max-width: 600px) {
+    .paket-galeri,
+    .etki-grid,
+    .site-haritasi {
+        grid-template-columns: 1fr;            /* Tüm kutular tek sütun (alt alta) olur */
+    }
+
+    .logo-kutu h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;                       /* Menü linkleri sığmazsa alt satıra düzgün geçer */
+        justify-content: center;
+        gap: 8px;
+    }
+
+    nav a {
+        margin: 0;
+        padding: 8px 14px;
+        font-size: 14px;
+    }
+
+    .slider-kapsayici {
+        height: 240px;
+    }
+
+    .hero-kart,
+    .amac-kart,
+    .saatler-kutu,
+    .bilgi-kutu,
+    .form-kutu {
+        padding: 28px 18px;
+    }
+
+    .hero-kart h2,
+    .sayfa-baslik h2 {
+        font-size: 26px;
+    }
+
+    .kategori-baslik {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    .buton-satir {
+        flex-direction: column;                /* Seçimi Temizle ve Ödemeye Geç butonları alt alta geçer */
+    }
+
+    .saat-tablosu th,
+    .saat-tablosu td {
+        padding: 10px 8px;
+        font-size: 13px;
+    }
+}

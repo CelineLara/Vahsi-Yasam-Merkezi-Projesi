@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="CimCime Hayvan Yaşam Merkezi adres, telefon, e-posta bilgileri ve gönüllü başvuru / ihbar iletişim formu.">
+    <title>İletişim | CHYM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-kutu">
+            <h1>CimCime Hayvan Yaşam Merkezi</h1>
+            <span class="kisaltma">CHYM • Yaban Hayatı Koruma</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hayvanlar.html">Hayvanlarımız</a>
+            <a href="destek.html">Destek Paketleri</a>
+            <a href="iletisim.html" class="aktif">İletişim</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="sayfa-baslik">
+            <h2>Bizimle İletişime Geçin</h2>
+            <p>Gönüllü başvuruları, yaralı hayvan ihbarları veya sorularınız için bize ulaşabilirsiniz.</p>
+        </section>
+
+        <!-- İki Sütunlu İletişim Alanı (Sol: Bilgiler, Sağ: Form) -->
+        <section class="iletisim-kapsayici">
+
+            <!-- SOL TARAF: İletişim Bilgileri -->
+            <div class="bilgi-kutu">
+                <h3>Merkez Bilgilerimiz</h3>
+                
+                <div class="bilgi-satir">
+                    <span class="etiket">ADRESİMİZ</span>
+                    <p>Buzdevri Mah. Aslankral Sokak, Arı Caddesi<br>Esenyurt / Amerika</p>
+                </div>
+
+                <div class="bilgi-satir">
+                    <span class="etiket">E-MAİL</span>
+                    <p>cimcimeyemama@chym.com</p>
+                </div>
+
+                <div class="bilgi-satir">
+                    <span class="etiket">TELEFON NUMARAMIZ</span>
+                    <p>02234 783 8293</p>
+                </div>
+            </div>
+
+            <!-- SAĞ TARAF: İletişim Formu -->
+            <div class="form-kutu">
+                <h3>Bize Mesaj Bırakın</h3>
+                <form id="iletisimForm">
+                    <label for="ad">Adınız Soyadınız *</label>
+                    <input type="text" id="ad" placeholder="Örn. Ayşe Yılmaz" required>
+
+                    <label for="eposta">E-posta Adresiniz (İsteğe bağlı)</label>
+                    <input type="email" id="eposta" placeholder="ornek@eposta.com">
+
+                    <label for="konu">Konu</label>
+                    <select id="konu">
+                        <option value="Gönüllülük">Gönüllü Olmak İstiyorum</option>
+                        <option value="İhbar">Yaralı Hayvan İhbarı</option>
+                        <option value="Genel">Genel Soru / Öneri</option>
+                    </select>
+
+                    <label for="mesaj">Mesajınız *</label>
+                    <textarea id="mesaj" rows="4" placeholder="Mesajınızı buraya yazabilirsiniz..." required></textarea>
+
+                    <button type="submit" class="pembe-buton">Mesajı Gönder</button>
+                </form>
+
+                <p id="formSonuc" class="sonuc-yazi"></p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 CimCime Hayvan Yaşam Merkezi (CHYM)</p>
+    </footer>
+
+    <script src="iletisim.js"></script>
+</body>
+</html>
