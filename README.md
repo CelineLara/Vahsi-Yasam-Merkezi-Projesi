@@ -11,7 +11,7 @@ CimCime Hayvan Yaşam Merkezi (CHYM); doğada zarar görmüş veya yardıma muht
 - **Öğrenci No:26151513001 
 - **Program: Bilgisayar Programcılığı Programı
 - **Ders:** MBIL 107 – Web Tasarımının Temelleri (2026-2027 Güz Dönemi)
-- **Canlı Yayın (GitHub Pages):** [GitHub Pages Linkin]
+- **Canlı Yayın (GitHub Pages):** [[GitHub Pages Linkin]](https://celinelara.github.io/Vahsi-Yasam-Merkezi-Projesi/index.html)
 
 ---
 
